@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cadastro — AvançaTech</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=256&auto=format&fit=crop" alt="AvançaTech" />
+        <span class="brand">AvançaTech</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Início</a>
+        <a href="cards.html">Produtos</a>
+        <a href="historia.html">História</a>
+        <a href="cadastro.html" class="cta">Cadastrar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:28px;padding-bottom:28px;">
+    <section class="form-container">
+      <h2>Cadastro</h2>
+      <form class="cadastro-form" onsubmit="event.preventDefault(); alert('Cadastro simulado!')">
+        <div class="form-grid">
+          <div class="rough-field">
+            <input class="input" name="nome" placeholder="Nome" required />
+          </div>
+          <div class="rough-field">
+            <input class="input" name="cep" placeholder="CEP" required />
+          </div>
+
+          <div class="rough-field full">
+            <input class="input" name="endereco" placeholder="Endereço" required />
+          </div>
+
+          <div class="rough-field">
+            <input class="input" name="bairro" placeholder="Bairro" />
+          </div>
+
+          <div class="rough-field">
+            <input class="input" name="cidade" placeholder="Cidade" />
+          </div>
+
+          <div class="rough-field">
+            <input class="input" name="estado" placeholder="Estado" />
+          </div>
+
+          <div class="rough-field full">
+            <textarea class="textarea" name="comentario" placeholder="Comentário (5 linhas)"></textarea>
+          </div>
+
+          <div class="full" style="display:flex;justify-content:flex-end;">
+            <button class="submit-btn" type="submit">CADASTRAR</button>
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="socials">
+        <a aria-label="Twitter" href="#">T</a>
+        <a aria-label="LinkedIn" href="#">L</a>
+        <a aria-label="GitHub" href="#">G</a>
+      </div>
+      <div class="copyright">© AvançaTech</div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
